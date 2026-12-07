@@ -1,7 +1,7 @@
 # This is your sidebar TOC. The sidebar code loops through sections here and provides the appropriate formatting.
 entries:
 - title: sidebar
-  product: Outils IT
+  product: Thèmes
   version: 
   folders:
   - title: Home
@@ -188,6 +188,15 @@ entries:
     - title: Autres infos
       url: /Mendix_autres_infos.html
       output: web
+
+  - title: Base de données
+    output: web
+    folderitems:
+    - title: Linked Data
+      url: /BD_linked_data.html
+      output: web
+      type: homepage
+
 
   - title: Digital Gov.
     output: web
