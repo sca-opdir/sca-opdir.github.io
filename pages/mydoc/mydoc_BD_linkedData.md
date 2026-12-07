@@ -9,20 +9,24 @@ permalink: BD_linked_data.html
 folder: mydoc
 ---
 
-### Concaténation de chaines
+### LINDAS
 
-Par ex: pour agréger en concaténant City par State
+[https://lindas.admin.ch](https://lindas.admin.ch)
 
-[source](https://community.sap.com/t5/technology-blogs-by-members/string-aggregation-on-webi-report-level/ba-p/13168326)
+### Divers
 
-To achieve the result follow the steps:
+Géodonnées Linked Data [geo.admin.ch](https://www.geo.admin.ch/fr/service-linked-data-lier-les-geodonnees)
 
-1) First drag State & City objects on report and sort result by State and City in ascending order.
+https://github.com/metadata-swiss
 
-2) Create dimension like
 
-Cities =[City]+";"+Previous(Self;([State]))
 
-3)Create measure like
+### Linked Data Days 2026
 
-length_cities=Length([Cities])
+ Stefan Kwasnitza  LINDAS
+Rückblick, Standortbestimmung und Ausblick
+https://www.bfh.ch/dam/jcr:deba3a2d-478f-4903-874b-5477188111b8/05_LDD_Stefan%20Kwasnitza.pdf
+
+### Rapport du CDF
+
+[Utilisation des services Linked Data](https://www.efk.admin.ch/en/audit/use-of-linked-data-services/)
