@@ -9,6 +9,17 @@ permalink: geodata_autres_infos.html
 folder: mydoc
 ---
 
+## Swiss Territorial Data Lab
+
+[Swiss Territorial Data Lab](https://www.swisstopo.admin.ch/fr/stdl)
+
+[GitHub](https://github.com/swiss-territorial-data-lab/)
+
+[documentation détaillée](https://tech.stdl.ch/)
+
+projet [Updating the «Cultivable Area» Layer of the Agricultural Office, Canton of Thurgau](https://tech.stdl.ch/PROJ-TGLN/)
+
+
 ## Ressources en ligne
 
 [https://naturagis.fr/cartographie-sig/ressources-en-ligne-gratuites-pour-se-former-a-distance-sig-geomatique-cartographie-donnees/](https://naturagis.fr/cartographie-sig/ressources-en-ligne-gratuites-pour-se-former-a-distance-sig-geomatique-cartographie-donnees/)
