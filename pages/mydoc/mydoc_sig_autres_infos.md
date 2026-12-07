@@ -17,7 +17,10 @@ folder: mydoc
 
 [documentation détaillée](https://tech.stdl.ch/)
 
-projet [Updating the «Cultivable Area» Layer of the Agricultural Office, Canton of Thurgau](https://tech.stdl.ch/PROJ-TGLN/)
+exemples de projet
+- [Updating the «Cultivable Area» Layer of the Agricultural Office, Canton of Thurgau](https://tech.stdl.ch/PROJ-TGLN/)
+- [Tree Detection from Point Clouds over the Canton of Geneva ](https://tech.stdl.ch/PROJ-TREEDET/)
+- [Object Detection Framework](https://tech.stdl.ch/TASK-IDET/) 
 
 
 ## Ressources en ligne
