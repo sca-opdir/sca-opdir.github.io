@@ -173,7 +173,7 @@ entries:
     - title: ArcGIS
       url: /arcgis_autres_infos.html
       output: web
-    - title: Data & GeoAI
+    - title: Divers & GeoAI
       url: /geodata_autres_infos.html
       output: web
 
