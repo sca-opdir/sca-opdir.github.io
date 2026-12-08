@@ -23,6 +23,13 @@ exemples de projet
 - [Object Detection Framework](https://tech.stdl.ch/TASK-IDET/) 
 
 
+## Stratégie suisse pour la géoinformation 
+
+site web [https://www.geoinformation.ch/](https://www.geoinformation.ch/)
+
+Abschlussbericht "[Auslegeordnung Aus- und Weiterbildung Geoinformation](https://www.geoinformation.ch/dam/fr/sd-web/sIzXOZeko8eS/230913_Abschlussbericht_Auslegeordnung_V1.1_final.pdf)"
+
+
 ## Ressources en ligne
 
 [https://naturagis.fr/cartographie-sig/ressources-en-ligne-gratuites-pour-se-former-a-distance-sig-geomatique-cartographie-donnees/](https://naturagis.fr/cartographie-sig/ressources-en-ligne-gratuites-pour-se-former-a-distance-sig-geomatique-cartographie-donnees/)
