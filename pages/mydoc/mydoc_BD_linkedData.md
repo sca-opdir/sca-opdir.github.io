@@ -13,14 +13,18 @@ folder: mydoc
 
 [https://lindas.admin.ch](https://lindas.admin.ch)
 
- tutorials for the Linked Data Service (LINDAS) of the Swiss Federal Archives : [https://github.com/SwissFederalArchives/LD-Tutorials](https://github.com/SwissFederalArchives/LD-Tutorials)
+### Formation
+
+- tutorials for the Linked Data Service (LINDAS) of the Swiss Federal Archives : [https://github.com/SwissFederalArchives/LD-Tutorials](https://github.com/SwissFederalArchives/LD-Tutorials)
+
+- rapport de la BFH sur la formation dans le domaine des linked data : [tableau excel](https://www.geoinformation.ch/dam/de/sd-web/3YMfc9OxPfTG/Overview%20Linked%20Data%20Education.xlsx), [rapport PDF](https://www.geoinformation.ch/dam/de/sd-web/R4Wp77z6iOIQ/Documentation%20Overview%20Linked%20Data%20Education.pdf)
+
 
 ### Divers
 
 Géodonnées Linked Data [geo.admin.ch](https://www.geo.admin.ch/fr/service-linked-data-lier-les-geodonnees)
 
 https://github.com/metadata-swiss
-
 
 
 ### Linked Data Days 2026
