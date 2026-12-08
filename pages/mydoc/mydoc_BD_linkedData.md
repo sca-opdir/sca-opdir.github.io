@@ -13,6 +13,8 @@ folder: mydoc
 
 [https://lindas.admin.ch](https://lindas.admin.ch)
 
+ tutorials for the Linked Data Service (LINDAS) of the Swiss Federal Archives : [https://github.com/SwissFederalArchives/LD-Tutorials](https://github.com/SwissFederalArchives/LD-Tutorials)
+
 ### Divers
 
 Géodonnées Linked Data [geo.admin.ch](https://www.geo.admin.ch/fr/service-linked-data-lier-les-geodonnees)
