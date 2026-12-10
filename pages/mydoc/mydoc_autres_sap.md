@@ -1,6 +1,6 @@
 ---
-title: Data viz
-keywords: IT
+title: Autres infos SAP
+keywords: IT, SAP
 last_updated: January 13, 2026
 tags: [SAP]
 summary: "divers trucs/astuces SAP"
