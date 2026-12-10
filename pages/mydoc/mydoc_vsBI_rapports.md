@@ -84,8 +84,6 @@ folder: mydoc
     <summary>attributs</summary>
     <ul>
 
-
-     
       
       <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AXlKrnPm_aRMqY2SHBgsWfM" target="blank">check_ARF_et_BCE</a> : surfaces avec attributs non-recours PPh grandes cultures (ARF) et bande culturale extensive (BCE) (incompatibles) <div class="info-rapport">il n'y a pas de paiement ARF si la surface a l'attribut BCE, permet de vérifier si cela concerne beaucoup d'exploitations/surfaces</div></li>
       <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AVouHcTjnO1Kk8rK88ovEHc" target="blank">check_attributs_et_inscriptions</a> : vérifier insc. PPh exploitation <-> attribut sur les surfaces <div class="info-rapport">permet par exemple de vérifier que les attributs des surfaces sont bien enlevés lorsque l'inscription est enlevée au niveau exploitation ou que des attributs n'ont pas été rajoutés avec l'outil de modifs en masse à des exploitations qui n'avaient pas l'inscription</div></li>
@@ -126,12 +124,14 @@ folder: mydoc
   <details>
     <summary>exploitations</summary>
     <ul>
+            <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AXUijSbcoHVBuRqCkz9YQNk" target="blank">check_exploitations_animaux_sans_BDTA</a> : vérifier que toutes les exploitations avec UGB ont un numéro BDTA</li>
       <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=Abqj5g17f6ROpgyEATTI5wE" target="blank">check_indications_générales_v2</a> : vérification des indications générales (très lent à l'ouverture)<div class="info-rapport">vérifier les indications générales en fonction des données des exploitations (cette version ne tient pas compte des UP)</div></li>
             <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AQ2NQuLipg5KlBk_SqjtF7M" target="blank">check_indications_générales_v3_animaux</a> : vérification des indications générales, en lien avec les animaux en prenant en compte les UP<div class="info-rapport">idem précédent, pour les indications générales en lien avec les animaux</div></li>
       <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AaoK5dqMfI9OuTzwXoqJkzc" target="blank">check_indications_générales_v3_QP</a> : vérification des indications générales, en lien avec QP en prenant en compte les UP<div class="info-rapport">idem précédent, pour les indications générales en lien avec la qualité du paysage</div></li>
       <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AQ8Wd6CFdxREg3zKENIeiL8" target="blank">check_indications_générales_v3_surfaces</a> : vérification des indications générales, en lien avec les surfaces en prenant en compte les UP<div class="info-rapport">idem précédent, pour les indications générales en lien avec les données de surface</div></li>
       <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AQVZjLzuD2BOoUd9LfPTGUM" target="blank">check_inscriptions_OC_région</a> : vérification inscription OC ACAV <-> BVO, Haut<->Bas-VS<div class="info-rapport">permet d'identifier les exploitations du Haut-VS inscrites ACAV et celles du Bas-VS inscrites BVO</div> </li>
       <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AQkxyjKlJj9LvmgAZAtbDC0" target="blank">comparaison_écritures_ordres</a> : comparer les montants des ordres et écritures<div class="info-rapport">vérifier les montants des ordres de l'onglet Ecritures vs. ceux des onglets Acompte/Paiement</div> </li>
+<li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AYXjQwyAu_VOkJrfFRvSG_A" target="blank">exploitations_supp_avec_paiements</a> : vérifier que les exploitations qui ont eu un paiement ou un acompte ne sont pas marquées pour suppression</li>
       <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AWxBrABbr9JNt9ZIyWf82Og" target="blank">liste_exploitations_99_numBDTA</a> : ne doit pas être en forme 99 si num. BDTA<div class="info-rapport">permet de vérifier que les exploitations sans pdir avec numéro BDTA ou UGB sont en forme 15 et pas 99</div></li>
       <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AWYA7YAWYEhGpjJd0YEtG7Y" target="blank">liste_exploitations_liées_supp</a> : exploitation avec exploit. parent ou enfant marquée pour supp. <div class="info-rapport">vérifier que les exploitations ne sont pas liées à une exploitation parent ou enfant marquée pour suppression</div></li>
       <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AVuIqeMGF0lCifgurwRVJiw" target="blank">liste_exploitations_parents_OC</a> : exploitations de forme 1,2,6 sans OC et dont le parent n'a pas d'OC non plus<div class="info-rapport">lister les exploitations qui n'ont pas d'OC, en prenant en compte leur exploitation parent</div></li>
@@ -239,6 +239,7 @@ folder: mydoc
             <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AW5nZuYayJpHhm36EDS_AwE" target="blank">liste_inscriptions_indications</a> : liste complète inscriptions/demandes de contributions + indications générales</li>
 <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AWbAfzw5X.FCqZgBujdb3wU" target="blank">liste_inscriptions_SST_SRPA_bio</a> : inscription SST ou SRPA des exploitations Bio</li>
       <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=ARP0QqUlFLxGjFA7nzwBz9c" target="blank">liste_réductions</a> : liste des réductions</li>
+      <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AZdZCR3dYF1LuAx_tQl1Un8" target="blank">liste_régions_district_commune</a> : liste des communes avec assignement districts et régions</li>
             <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AWkLTl8IzXVLmY0fli6ijso" target="blank">liste_statut_marital</a> : statut marital des exploitants</li>
   </ul>
   </details>
@@ -256,7 +257,7 @@ folder: mydoc
 
             <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AUKfuVp9XnlEkk85MRBxrSk" target="blank">liste_exploitants_naissance_décès</a> : liste des exploitants ; 1er onglet = filtre sur année de naissance ; 2ème onglet = filtre sur date de décès ; 3ème onglet : exploitants des exploitations (tout)</li>
             <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AZrmQj9lyLJAuo.zfIbGqrA" target="blank">liste_exploitations_cantonales</a> : liste des exploitations cantonales</li>
-                  <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=ATU2rG8Ov7JLq8PznMy9bKU" target="blank">liste_exploitations_cotisations_ACAV</a> : liste surf. coti ACAV</li>
+                  <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=ATU2rG8Ov7JLq8PznMy9bKU" target="blank">liste_exploitations_cotisations_ACAV</a> : calcul cotisation ACAV liée aux surfaces (S10, S20, S30 et S99 uniquement) et prog. facultatifs</li>
          <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=ATU2rG8Ov7JLq8PznMy9bKU" target="blank">liste_exploitations_cotisations_ACAV_surfaces</a> : calcul cotisation ACAV liée aux surfaces (S10, S20, S30 et S99 uniquement) - y.c. UP</li>
             <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AX3lCmQG0TpFpH96Ttiwv4g" target="blank">liste_exploitations_cotisations_BVO</a> : liste surf. coti BVO</li>
             <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AQ3O25JmrahNsQ5W0UCugzk" target="blank">liste_exploitations_exploitants</a> : liste des exploitations et exploitants avec coordonnées des exploitants</li>
