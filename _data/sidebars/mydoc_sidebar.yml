@@ -212,9 +212,15 @@ entries:
   - title: Autres
     output: web
     folderitems:
+    - title: Trucs SAP
+      url: /autres_SAP.html
+      output: web
     - title: Divers outils IT
       url: /autres_outils_IT.html
       output: web
     - title: Data viz
       url: /autres_dataviz.html
+      output: web
+    - title: Formations
+      url: /autres_formations.html
       output: web
