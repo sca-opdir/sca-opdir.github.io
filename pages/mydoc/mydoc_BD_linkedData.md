@@ -1,8 +1,8 @@
 ---
 title: Linked data
-keywords: BD
+keywords: database
 last_updated: December 7, 2026
-tags: [BD]
+tags: [database]
 summary: "diverses infos sur les linked data"
 sidebar: mydoc_sidebar
 permalink: BD_linked_data.html
