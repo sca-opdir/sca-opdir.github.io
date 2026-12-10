@@ -131,9 +131,7 @@ entries:
     - title: Arcpy / Python toolbox
       url: /Python_toolbox_arcpy.html
       output: web
-    - title: SQL
-      url: /SQL_snippets.html
-      output: web
+
 
       
   - title: PowerBI
@@ -196,7 +194,9 @@ entries:
       url: /BD_linked_data.html
       output: web
       type: homepage
-
+    - title: SQL
+      url: /SQL_snippets.html
+      output: web
 
   - title: Digital Gov.
     output: web
