@@ -336,5 +336,12 @@ folder: mydoc
       <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AXhfSlxXkNpEtCQUoF12I8o" target="blank">liste_surfaces_viti_OFS</a> : liste des surfaces 701/717 pour un numéro OFS donnéé<div class="info-rapport">pour démo à l'OViti</div></li>
   </ul>
 </details>
+<details>
+  <summary>
+     <span class="titre-rouge">SCC</span> : rapports pour l'OPDir-SCC</summary>
+    <ul>
+     <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AUFcrUyv.VpLre7GjzL69Hg" target="blank">liste_surfaces_supplément_céréales</a> : liste des surfaces au bénéfice du supplément céréales</li>
+  </ul>
+</details>
 
 </div>
