@@ -38,6 +38,9 @@ Rapport [LLM et infrastructure de données géographiques](https://www.geoinform
 
 ## Ressources en ligne
 
+Tutoriels du Gouvernement du Canada [Remote Sensing Educational Resources](https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/educational-resources)
+
+
 [https://naturagis.fr/cartographie-sig/ressources-en-ligne-gratuites-pour-se-former-a-distance-sig-geomatique-cartographie-donnees/](https://naturagis.fr/cartographie-sig/ressources-en-ligne-gratuites-pour-se-former-a-distance-sig-geomatique-cartographie-donnees/)
 
 
