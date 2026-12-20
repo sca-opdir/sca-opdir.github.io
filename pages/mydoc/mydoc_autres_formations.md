@@ -19,6 +19,7 @@ Cours en ligne [iCompetent](https://icompetent.com/fr/courses?view=online)
 
 [FernUniversität Hagen](https://www.fernuni-hagen.de/index.shtml)
 
+[4C16 - Deep Learning and its Applications](https://frcs.github.io/4C16-LectureNotes/) (François Pitié)
 
 ## Géodonnées
 
