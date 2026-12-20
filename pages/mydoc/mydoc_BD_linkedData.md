@@ -13,6 +13,8 @@ folder: mydoc
 
 [https://lindas.admin.ch](https://lindas.admin.ch)
 
+[Visualize](https://visualize.admin.ch/fr) : Visualisez les données ouvertes de l’administration publique suisse
+
 [I14Y structure explorer](https://harmgraph.toolbox.i14y.c.bfs.admin.ch/) : visualization tool for exploring data structures on Swiss interoperability platform
 
 [MeLODy](https://www.melody-bot.ch/) : bot open source basé sur les linked data 
@@ -21,12 +23,24 @@ folder: mydoc
 
 GitHub [sfa-chat-graph](https://github.com/SwissFederalArchives/sfa-chat-graph) : Prototype RAG system for querying Swiss Federal Archives RDF knowledge graphs through natural language
 
+GitHub Tuto : [LINDAS i14y SPARQL examples](https://github.com/metadata-swiss/LINDAS/blob/main/SPARQL_EXAMPLES.md)
+
+Linked open data de [Zurich](https://www.stadt-zuerich.ch/de/politik-und-verwaltung/statistik-und-daten/linked-open-data.html) 
+
+Interrogation SPARQL des linked data de la ville de Zurich : [https://ld.integ.stzh.ch/sparql](https://ld.integ.stzh.ch/sparql)
+
+Staatsarchiv-BS Linked Data : [GitHub tool](https://github.com/Staatsarchiv-Basel-Stadt/LOD-Pipeline) to generate triples from a JSON file using a carml mapping.
+
+Expressive RDF Mapper (XRM) : [GitHub tool](https://github.com/zazuko/expressive-rdf-mapper#installation-instructions) to generate the mapping files out of the XRM mappings ; Expressive RDF Mapper (XRM) is an RDF mapping language for humans. It greatly facilitates the mapping of non-RDF resources to RDF, offering several features such as autocomplete, code lookup, and a type-safe experience. XRM is available as an Eclipse and Visual Studio Code Plugin.
+
+
 ### Formation
 
 - tutorials for the Linked Data Service (LINDAS) of the Swiss Federal Archives : [https://github.com/SwissFederalArchives/LD-Tutorials](https://github.com/SwissFederalArchives/LD-Tutorials)
 
 - rapport de la BFH sur la formation dans le domaine des linked data : [tableau excel](https://www.geoinformation.ch/dam/de/sd-web/3YMfc9OxPfTG/Overview%20Linked%20Data%20Education.xlsx), [rapport PDF](https://www.geoinformation.ch/dam/de/sd-web/R4Wp77z6iOIQ/Documentation%20Overview%20Linked%20Data%20Education.pdf)
 
+- tutoriel de Zurich pour l'utilisation de leur linked data : [tuto GitHub](https://github.com/StatistikStadtZuerich/documentation/blob/master/Linked_Data/GettingStarted/GettingStartedZurichLOSD.md)
 
 ### Divers
 
@@ -49,6 +63,20 @@ https://github.com/metadata-swiss
 
 [Utilisation des services Linked Data](https://www.efk.admin.ch/en/audit/use-of-linked-data-services/)
 
+### Agriculture
+AGROVOC : relevant Linked Open Data set about agriculture available for public use and facilitates access and visibility of data across domains and languages
+
+### Autres softwares
+
+[HermiT OWL Reasoner](http://www.hermit-reasoner.com/) : first publicly-available OWL reasoner based on a novel “hypertableau” calculus which provides much more efficient reasoning than any previously-known algorithm.
+
+[Apache Jena](https://jena.apache.org/) : A free and open source Java framework for building Semantic Web and Linked Data applications.
+
+[RDF playground](https://rdfplayground.dcc.uchile.cl/)
+
+[YATE](https://perfectkb.github.io/yate/) : Yet Another Turtle Editor
+
+--------------------------------------------------------------------------------------------------------
 
 le résumé ci-dessous a été généré par ChatGPT suite à un chat sur le sujet
 
