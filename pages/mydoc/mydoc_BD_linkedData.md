@@ -58,6 +58,8 @@ Géodonnées Linked Data [geo.admin.ch](https://www.geo.admin.ch/fr/service-link
 
 https://github.com/metadata-swiss
 
+[The Linked Open Data Cloud](https://lod-cloud.net/)
+
 
 ### Linked Data Days 2026
 
