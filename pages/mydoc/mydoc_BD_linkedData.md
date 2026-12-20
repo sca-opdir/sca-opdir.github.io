@@ -97,6 +97,8 @@ Interrogation en SPARQL des données [wikidata](https://query.wikidata.org/)
 
 [QLever](https://github.com/ad-freiburg/qlever) (pronounced "Clever") is a graph database implementing the RDF and SPARQL standards. QLever can efficiently load and query very large datasets, even with hundreds of billions of triples, on a single commodity PC or server. 
 
+[OntoInk](https://ise-fizkarlsruhe.github.io/ontoink/) : A MkDocs plugin that renders RDF/Turtle as interactive, publication-ready ontology diagrams — with SHACL constraints, OWL reasoning and live editing on the page.
+
 --------------------------------------------------------------------------------------------------------
 
 le résumé ci-dessous a été généré par ChatGPT suite à un chat sur le sujet
