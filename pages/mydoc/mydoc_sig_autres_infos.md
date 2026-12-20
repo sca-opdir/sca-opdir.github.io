@@ -38,6 +38,9 @@ Rapport [LLM et infrastructure de données géographiques](https://www.geoinform
 
 ## Ressources en ligne
 
+Tutoriels [space4water](https://www.space4water.org/s4w/web/training-material), par exemple [Agricultural crop classification with synthetic aperture radar and optical remote sensing](https://www.space4water.org/capacity-building-and-training-material/arset-agricultural-crop-classification-synthetic-aperture)
+
+
 Tutoriels du Gouvernement du Canada [Remote Sensing Educational Resources](https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/educational-resources)
 
 
@@ -46,6 +49,7 @@ Tutoriels du Gouvernement du Canada [Remote Sensing Educational Resources](https
 
 [https://hub-geomatique-unilasalle-fr.hub.arcgis.com/](https://hub-geomatique-unilasalle-fr.hub.arcgis.com/)
 
+Workshop tutoriel QGIS [https://antonys.github.io/qgis-workshop](https://antonys.github.io/qgis-workshop/)/
 
 
 TODO : [https://tech.stdl.ch/PROJ-TGLN/](https://tech.stdl.ch/PROJ-TGLN/)
