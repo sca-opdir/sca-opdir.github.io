@@ -29,6 +29,12 @@ site web [https://www.geoinformation.ch/](https://www.geoinformation.ch/)
 
 Abschlussbericht "[Auslegeordnung Aus- und Weiterbildung Geoinformation](https://www.geoinformation.ch/dam/fr/sd-web/sIzXOZeko8eS/230913_Abschlussbericht_Auslegeordnung_V1.1_final.pdf)"
 
+## Autres outils/infos
+
+[Geoharvester](https://github.com/FHNW-IGEO/Geoharvester) : A scraper, search engine and data portal for Swiss Geoservices (WMS, WFS, WFTS).
+
+Rapport [LLM et infrastructure de données géographiques](https://www.geoinformation.ch/dam/fr/sd-web/tQEUuAbIjTTw/Camptocamp-Bericht2.pdf)
+
 
 ## Ressources en ligne
 
