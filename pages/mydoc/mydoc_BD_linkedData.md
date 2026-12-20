@@ -9,9 +9,17 @@ permalink: BD_linked_data.html
 folder: mydoc
 ---
 
-### LINDAS
+### Outils suisses
 
 [https://lindas.admin.ch](https://lindas.admin.ch)
+
+[I14Y structure explorer](https://harmgraph.toolbox.i14y.c.bfs.admin.ch/) : visualization tool for exploring data structures on Swiss interoperability platform
+
+[MeLODy](https://www.melody-bot.ch/) : bot open source basé sur les linked data 
+
+[pylindas](https://github.com/SwissFederalArchives/lindas-pylindas) : package for building and publishing linked data cubes according to the cube.link schema ; This schema is used to transform tabular data into RDF.
+
+GitHub [sfa-chat-graph](https://github.com/SwissFederalArchives/sfa-chat-graph) : Prototype RAG system for querying Swiss Federal Archives RDF knowledge graphs through natural language
 
 ### Formation
 
