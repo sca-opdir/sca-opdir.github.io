@@ -11,7 +11,11 @@ folder: mydoc
 
 ### Outils suisses
 
+Handbook Linked OpenData Swiss [https://handbook.opendata.swiss](https://handbook.opendata.swiss)
+
 [https://lindas.admin.ch](https://lindas.admin.ch)
+
+[LD Tutorials](https://github.com/SwissFederalArchives/LD-Tutorials) : This Repository contains tutorials for the Linked Data Service (LINDAS) of the Swiss Federal Archives using JupyterLite Notebooks
 
 [Visualize](https://visualize.admin.ch/fr) : Visualisez les données ouvertes de l’administration publique suisse
 
@@ -33,14 +37,20 @@ Staatsarchiv-BS Linked Data : [GitHub tool](https://github.com/Staatsarchiv-Base
 
 Expressive RDF Mapper (XRM) : [GitHub tool](https://github.com/zazuko/expressive-rdf-mapper#installation-instructions) to generate the mapping files out of the XRM mappings ; Expressive RDF Mapper (XRM) is an RDF mapping language for humans. It greatly facilitates the mapping of non-RDF resources to RDF, offering several features such as autocomplete, code lookup, and a type-safe experience. XRM is available as an Eclipse and Visual Studio Code Plugin.
 
+[I14Y Handbook](https://github.com/metadata-swiss/handbook/) : This repository contains the source for the online manual of the interoperability platform I14Y.
 
-### Formation
+
+
+
+### Formations
 
 - tutorials for the Linked Data Service (LINDAS) of the Swiss Federal Archives : [https://github.com/SwissFederalArchives/LD-Tutorials](https://github.com/SwissFederalArchives/LD-Tutorials)
 
 - rapport de la BFH sur la formation dans le domaine des linked data : [tableau excel](https://www.geoinformation.ch/dam/de/sd-web/3YMfc9OxPfTG/Overview%20Linked%20Data%20Education.xlsx), [rapport PDF](https://www.geoinformation.ch/dam/de/sd-web/R4Wp77z6iOIQ/Documentation%20Overview%20Linked%20Data%20Education.pdf)
 
 - tutoriel de Zurich pour l'utilisation de leur linked data : [tuto GitHub](https://github.com/StatistikStadtZuerich/documentation/blob/master/Linked_Data/GettingStarted/GettingStartedZurichLOSD.md)
+
+- [SPARQL Tutorial](https://docs.data.world/tutorials/sparql/)
 
 ### Divers
 
@@ -64,7 +74,8 @@ https://github.com/metadata-swiss
 [Utilisation des services Linked Data](https://www.efk.admin.ch/en/audit/use-of-linked-data-services/)
 
 ### Agriculture
-AGROVOC : relevant Linked Open Data set about agriculture available for public use and facilitates access and visibility of data across domains and languages
+
+[AGROVOC](https://www.fao.org/agrovoc/) : relevant Linked Open Data set about agriculture available for public use and facilitates access and visibility of data across domains and languages
 
 ### Autres softwares
 
@@ -75,6 +86,14 @@ AGROVOC : relevant Linked Open Data set about agriculture available for public u
 [RDF playground](https://rdfplayground.dcc.uchile.cl/)
 
 [YATE](https://perfectkb.github.io/yate/) : Yet Another Turtle Editor
+
+Interrogation en SPARQL des données [wikidata](https://query.wikidata.org/)
+
+[Tarql](https://tarql.github.io/) is a command-line tool for converting CSV files to RDF using SPARQL
+
+[Ontop](https://ontop-vkg.org/guide/) is a Virtual Knowledge Graph system. It exposes the content of arbitrary relational databases as knowledge graphs. These graphs are virtual, which means that data remains in the data sources instead of being moved to another database. Ontop translates SPARQL queries (opens new window)expressed over the knowledge graphs into SQL queries executed by the relational data sources. It relies on R2RML mappings (opens new window)and can take advantage of lightweight ontologies
+
+[QLever](https://github.com/ad-freiburg/qlever) (pronounced "Clever") is a graph database implementing the RDF and SPARQL standards. QLever can efficiently load and query very large datasets, even with hundreds of billions of triples, on a single commodity PC or server. 
 
 --------------------------------------------------------------------------------------------------------
 
