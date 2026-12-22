@@ -201,6 +201,9 @@ entries:
   - title: Digital Gov.
     output: web
     folderitems:
+    - title: BPMN
+      url: /digo_BPMN.html
+      output: web
     - title: opensource et libres
       url: /digo_opensource.html
       output: web
