@@ -24,7 +24,8 @@ folder: mydoc
 
 ##### Contrôles 
 
-* Rubriques Acontrol et schémas de réduction Annexe 8 : <https://sca-opdir.shinyapps.io/rubriques-acontrol>
+* Rubriques Acontrol et schémas de réduction Annexe 8 (depuis 2024) : <https://sca-opdir.github.io/rubriques-acontrol>
+* Jusqu'à 2026 : <https://sca-opdir.shinyapps.io/rubriques-acontrol>
 * Ancienne version : <https://sca-opdir.shinyapps.io/controles-reductions-pdir> - pas à jour
 
 
