@@ -15,6 +15,8 @@ folder: mydoc
 
 * Checklist de contrôle ; lien rubriques contrôles publics <-> points de contrôle privés : [https://sca-opdir.github.io/checklist-controle](https://sca-opdir.github.io/checklist-controle)
 
+* Rubriques Acontrol [https://sca-opdir.github.io/rubriques-acontrol](https://sca-opdir.github.io/rubriques-acontrol)
+
 ### Bureautique
 
 * Conversion de doc en docx (application c#) et modification en masse de doc->docx (via XML) 
