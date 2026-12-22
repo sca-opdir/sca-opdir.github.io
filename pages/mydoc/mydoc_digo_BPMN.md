@@ -5,7 +5,7 @@ last_updated: December 22, 2026
 keywords: AP, DiGo, BPMN, processus, procédures, modélisation, automatisation
 summary: "Principes du BPMN 2.0, signification des symboles, règles de modélisation, pièges à éviter et bonnes pratiques."
 sidebar: mydoc_sidebar
-permalink: digo_BPMNN.html
+permalink: digo_BPMN.html
 folder: mydoc
 ---
 
