@@ -9,6 +9,8 @@ permalink: digo_BPMN.html
 folder: mydoc
 ---
 
+(résumé rédigé à l'aide de ChatGPT)
+
 ## 1. Qu’est-ce que le BPMN ?
 
 Le **BPMN (Business Process Model and Notation)** est une notation graphique normalisée qui permet de représenter les processus métier. La spécification de référence est le BPMN 2.0.2, publiée par l’Object Management Group (OMG).
@@ -294,6 +296,8 @@ Avant de publier ou d'automatiser un diagramme BPMN, vérifier les points suivan
 - [ ] La version du modèle, le responsable et les hypothèses sont documentés.
 
 ## 9. Ressources et références
+
+Source : [https://processcamp.io/course/bpmn](https://processcamp.io/course/bpmn)
 
 | Ressource | Description |
 |---|---|
