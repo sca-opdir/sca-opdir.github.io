@@ -1,6 +1,6 @@
 ---
 title: Python apps internes
-tags: [Python]
+tags: [Python,apps]
 last_updated: December 27, 2026
 keywords: python, apps
 summary: "liste des applications Python usage interne"
