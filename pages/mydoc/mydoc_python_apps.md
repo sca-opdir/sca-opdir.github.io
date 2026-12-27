@@ -14,7 +14,7 @@ folder: mydoc
 
 ### BBS
 
-* Request.xml <> Response.xml, appel du webservice, manipulation/extraction des XML : [Lancez-moi.bat](\\infra.vs.ch\dfs\SCA-DLW\PDIRECTS\1_Marie\7_dev\OPDir-Tools\REQ-RESP-BBS\Lancez-moi.bat)
+* [REQ-RESP-BBS](\\infra.vs.ch\dfs\SCA-DLW\PDIRECTS\1_Marie\7_dev\OPDir-Tools\REQ-RESP-BBS\Lancez-moi.bat) : request.xml <> response.xml, appel du webservice, manipulation/extraction des XML
 
 
 
