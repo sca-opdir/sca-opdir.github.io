@@ -9,9 +9,6 @@ permalink: opdir_webapps.html
 folder: mydoc
 ---
 
-{% include note.html content="Ne sont pas disponibles en lignes, usage offline uniquement" %}
-
-
 ### Privées
 
 * **[SIPA_Explorer](\\infra.vs.ch\dfs\SCA-DLW\PDIRECTS\1_Marie\7_dev\OPDir-Tools\SIPA_Explorer\app\index.html)** : manipulation et extraction des zip SIPA SCAGEN
