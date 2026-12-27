@@ -15,7 +15,7 @@ folder: mydoc
 
 ##### Données OFAG
 
-* Exploration des catalogues SIPA
+* Exploration des catalogues SIPA [Z:\SCI-KDI\Asa2011\agate.ch\Lecture catalogue OFAG par R](Z:\SCI-KDI\Asa2011\agate.ch\Lecture catalogue OFAG par R)
 
 * pdir-calculator : calcul des contributions à partir des données de surfaces
 
