@@ -123,6 +123,10 @@ entries:
     - title: Python (internes)
       url: /Python_private.html
       output: web
+    - title: Web
+      url: /opdir_webapps.html
+      output: web
+
       
   - title: Programmation
     output: web
