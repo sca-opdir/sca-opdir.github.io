@@ -120,6 +120,10 @@ entries:
     - title: Shiny (publiques)
       url: /Shiny_public.html
       output: web
+    - title: Python (internes)
+      url: /Python_private.html
+      output: web
+      
   - title: Programmation
     output: web
     folderitems:
