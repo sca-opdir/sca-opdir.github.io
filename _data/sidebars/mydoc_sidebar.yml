@@ -110,13 +110,14 @@ entries:
     - title: Divers
       url: /IA_divers.html
       output: web
-  - title: Shiny
+      
+  - title: OPDir-Apps
     output: web
     folderitems:
-    - title: Apps internes
+    - title: Shiny (internes)
       url: /Shiny_private.html
       output: web
-    - title: Apps publiques
+    - title: Shiny (publiques)
       url: /Shiny_public.html
       output: web
   - title: Programmation
