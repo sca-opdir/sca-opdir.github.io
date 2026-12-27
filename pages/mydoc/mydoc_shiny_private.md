@@ -12,8 +12,7 @@ folder: mydoc
 {% include note.html content="Ne sont pas disponibles en lignes, usage offline uniquement" %}
 
 
-
-##### Données OFAG
+### Données OFAG
 
 * Exploration des catalogues SIPA [Z:\SCI-KDI\Asa2011\agate.ch\Lecture catalogue OFAG par R](Z:\SCI-KDI\Asa2011\agate.ch\Lecture catalogue OFAG par R)
 
@@ -23,13 +22,15 @@ folder: mydoc
 
 * Conversion fichiers BBS wide2long [TODO : à débugger ??]
 
-##### Contrôles 
+### Contrôles 
 
 * Préparation des campagnes de contrôles
   
 * Contrôles SCA : bordures tampon, date de fauche, SAU, SBER, contrôles admin
 
-##### Taxation/Admin
+* Publipostage résultats Q2 : [Lancez-moi.bat](\\infra.vs.ch\dfs\SCA-DLW\PDIRECTS\1_Marie\7_dev\OPDir-Tools\Publipostage_SPB2\Lancez-moi.bat)
+
+### Taxation/Admin
 
 * Génération de texte pour les taxateurs
 
