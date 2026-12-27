@@ -2,7 +2,7 @@
 title: "Apps pages"
 tagName: apps
 search: exclude
-permalink: tag_Apps.html
+permalink: tag_apps.html
 sidebar: mydoc_sidebar
 folder: tags
 ---
