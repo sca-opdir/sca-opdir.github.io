@@ -341,6 +341,16 @@ folder: mydoc
      <span class="titre-rouge">SCC</span> : rapports pour l'OPDir-SCC</summary>
     <ul>
      <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AUFcrUyv.VpLre7GjzL69Hg" target="blank">liste_surfaces_supplément_céréales</a> : liste des surfaces au bénéfice du supplément céréales</li>
+      <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=Ab_cJwSEA9ZKtDkMpgiQkTI" target="blank">statut_des_onglets</a> : monitoring du statut des onglets exploitation</li>
+      <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AUNb8l5PsQFCndq1e6Rlxq8" target="blank">validation_epdir</a> : monitoring des validations ePDir</li>
+  </ul>
+</details>
+<details>
+  <summary>
+     <span class="titre-rouge">Admin</span> : suivi des droits et utilisations des rapports</summary>
+    <ul>
+     <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AQxqDMXrIYFEutFKNSuhyik" target="blank">Cockpit technique</a> : droits d'accès</li>
+      <li><a href="https://bi.vs.ch/BOE/OpenDocument/opendoc/openDocument.jsp?sIDType=CUID&iDocID=AWRV1_v6EwtAo.kUBhmqjp4" target="blank">Cockpit audit</a> : utilisateurs et consultations</li>
   </ul>
 </details>
 
