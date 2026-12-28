@@ -26,6 +26,7 @@ folder: mydoc
 
 * Checklist de contrôle ; lien rubriques contrôles publics <-> points de contrôle privés : [https://sca-opdir.github.io/checklist-controle](https://sca-opdir.github.io/checklist-controle)
 
+* BPMN Viewer : éditeur XML <-> diagramme, import et export [https://sca-opdir.github.io/BPMN-viewer](https://sca-opdir.github.io/BPMN-viewer)
 
 
 
