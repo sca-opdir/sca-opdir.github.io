@@ -9,6 +9,38 @@ permalink: digo_BPMN.html
 folder: mydoc
 ---
 
+
+## Ressources et références
+
+Source : [ProcessCamp – cours BPMN](https://processcamp.io/course/bpmn)
+
+| Ressource | Description |
+|---|---|
+| [OMG – BPMN 2.0.2](https://www.omg.org/spec/BPMN/2.0.2/) | Spécification officielle de la notation. |
+| [ProcessCamp – Coursebook](https://processcamp.io/coursebook) | Cours de formation et cas pratiques. |
+| [ProcessCamp – BPMN Elements](https://processcamp.io/bpmn-elements) | Catalogue des symboles et de leurs variantes. |
+| [ProcessCamp – Common BPMN Mistakes](https://processcamp.io/guides/common-bpmn-mistakes) | Principales erreurs de modélisation. |
+| [ProcessCamp – BPM Traps](https://processcamp.io/exercises/bpm-traps) | Exercices sur les blocages et les exécutions répétées. |
+| [ProcessCamp – Best Practices](https://processcamp.io/exercises/best-practices) | Conventions de modélisation et de lisibilité. |
+| [Camunda – Best Practices](https://docs.camunda.io/docs/components/best-practices/best-practices-overview/) | Conseils de modélisation, d'automatisation et de validation. |
+| [Seven Process Modeling Guidelines (7PMG)](https://doi.org/10.1016/j.infsof.2009.08.004) | Recommandations de conception issues de la recherche scientifique. |
+
+Les leçons **BPMN 2.0 Foundation** (BusinessLearn®, 2025) transmises pour la préparation des supports V2 ont également servi à approfondir les aspects de notation (leçons 3 à 6), la méthode de modélisation et de revue (leçon 7) et l’application pratique (leçon 8). Les références précises aux pages figurent dans les deux PDF V2. Les recommandations pédagogiques ne doivent pas être confondues avec les exigences de la spécification OMG.
+
+### Supports de formation et aide-mémoires
+
+Les supports complémentaires réalisés pour approfondir les différents thèmes sont :
+
+- <a href="{{ '/files/bpmn/Formation_BPMN_2.0.pdf' | relative_url }}">Formation BPMN 2.0 – cours général (PDF)</a>
+- <a href="{{ '/files/bpmn/BPMN_2.0.2_Symboles_rares_et_modelisation_avancee.pdf' | relative_url }}">Symboles rares et modélisation avancée(PDF)</a>
+- <a href="{{ '/files/bpmn/BPMN_Livret_apprentissage_33_exemples.pdf' | relative_url }}">Livret d'apprentissage avec 33 exemples de processus (PDF)</a>
+- <a href="{{ '/files/bpmn/Referentiel_BPMN_68_elements.pdf' | relative_url }}">Référentiel illustré des 68 éléments BPMN (PDF)</a>
+- <a href="{{ '/files/bpmn/BPMN_Pieges_et_erreurs_a_eviter_V2.pdf' | relative_url }}">Pièges et erreurs à éviter – V2 (PDF, 27 fiches)</a>
+- <a href="{{ '/files/bpmn/BPMN_Conseils_et_bonnes_pratiques_V2.pdf' | relative_url }}">Conseils et bonnes pratiques – V2 (PDF, 22 fiches)</a>
+- <a href="{{ '/files/bpmn/BPMN_Cheat_Sheet_68_symboles.pdf' | relative_url }}">Cheat sheet des 68 symboles (PDF)</a>
+- <a href="{{ '/files/bpmn/BPMN_Cheat_Sheet_Grammaire_visuelle.pdf' | relative_url }}">Cheat sheet de la grammaire visuelle BPMN (PDF)</a>
+
+
 (résumé rédigé à l’aide de ChatGPT)
 
 ## 1. Qu’est-ce que le BPMN ?
@@ -389,32 +421,4 @@ Avant de publier ou d'automatiser un diagramme BPMN, vérifier les points suivan
 - [ ] Le processus est complet, cohérent, compréhensible et adapté à ses destinataires.
 - [ ] Les scénarios ont été validés par les personnes concernées.
 - [ ] La version du modèle, le responsable et les hypothèses sont documentés.
-
-## 9. Ressources et références
-
-Source : [ProcessCamp – cours BPMN](https://processcamp.io/course/bpmn)
-
-| Ressource | Description |
-|---|---|
-| [OMG – BPMN 2.0.2](https://www.omg.org/spec/BPMN/2.0.2/) | Spécification officielle de la notation. |
-| [ProcessCamp – Coursebook](https://processcamp.io/coursebook) | Cours de formation et cas pratiques. |
-| [ProcessCamp – BPMN Elements](https://processcamp.io/bpmn-elements) | Catalogue des symboles et de leurs variantes. |
-| [ProcessCamp – Common BPMN Mistakes](https://processcamp.io/guides/common-bpmn-mistakes) | Principales erreurs de modélisation. |
-| [ProcessCamp – BPM Traps](https://processcamp.io/exercises/bpm-traps) | Exercices sur les blocages et les exécutions répétées. |
-| [ProcessCamp – Best Practices](https://processcamp.io/exercises/best-practices) | Conventions de modélisation et de lisibilité. |
-| [Camunda – Best Practices](https://docs.camunda.io/docs/components/best-practices/best-practices-overview/) | Conseils de modélisation, d'automatisation et de validation. |
-| [Seven Process Modeling Guidelines (7PMG)](https://doi.org/10.1016/j.infsof.2009.08.004) | Recommandations de conception issues de la recherche scientifique. |
-
-Les leçons **BPMN 2.0 Foundation** (BusinessLearn®, 2025) transmises pour la préparation des supports V2 ont également servi à approfondir les aspects de notation (leçons 3 à 6), la méthode de modélisation et de revue (leçon 7) et l’application pratique (leçon 8). Les références précises aux pages figurent dans les deux PDF V2. Les recommandations pédagogiques ne doivent pas être confondues avec les exigences de la spécification OMG.
-
-### Supports de formation et aide-mémoires
-
-Les supports complémentaires réalisés pour approfondir les différents thèmes sont :
-
-- <a href="{{ '/files/bpmn/Formation_BPMN_2.0.pdf' | relative_url }}">Formation BPMN 2.0 – cours général (PDF)</a>
-- <a href="{{ '/files/bpmn/Referentiel_BPMN_68_elements.pdf' | relative_url }}">Référentiel illustré des 68 éléments BPMN (PDF)</a>
-- <a href="{{ '/files/bpmn/BPMN_Pieges_et_erreurs_a_eviter_V2.pdf' | relative_url }}">Pièges et erreurs à éviter – V2 (PDF, 27 fiches)</a>
-- <a href="{{ '/files/bpmn/BPMN_Conseils_et_bonnes_pratiques_V2.pdf' | relative_url }}">Conseils et bonnes pratiques – V2 (PDF, 22 fiches)</a>
-- <a href="{{ '/files/bpmn/BPMN_Cheat_Sheet_68_symboles.pdf' | relative_url }}">Cheat sheet des 68 symboles (PDF)</a>
-- <a href="{{ '/files/bpmn/BPMN_Cheat_Sheet_Grammaire_visuelle.pdf' | relative_url }}">Cheat sheet de la grammaire visuelle BPMN (PDF)</a>
 
