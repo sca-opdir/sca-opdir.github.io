@@ -420,5 +420,5 @@ Source : [ProcessCamp – cours BPMN](https://processcamp.io/course/bpmn)
 
 Les leçons **BPMN 2.0 Foundation** (BusinessLearn®, 2025) transmises pour la préparation des supports V2 ont également servi à approfondir les aspects de notation (leçons 3 à 6), la méthode de modélisation et de revue (leçon 7) et l’application pratique (leçon 8). Les références précises aux pages figurent dans les deux PDF V2. Les recommandations pédagogiques ne doivent pas être confondues avec les exigences de la spécification OMG.
 
-Les PDFs du cours BPMN 2.0 Foundation *ilearn* sont disponibles dans [ce dossier]("\\infra.vs.ch\dfs\SCA-DLW\PDIRECTS\1_Marie\6_autres infos\formations continues\moocs\ilearn_BPMN") sur le G. 
+Les PDF du cours BPMN 2.0 Foundation *ilearn* sont disponibles dans [ce dossier](file://infra.vs.ch/dfs/SCA-DLW/PDIRECTS/1_Marie/6_autres%20infos/formations%20continues/moocs/ilearn_BPMN) sur le lecteur G:.
 
